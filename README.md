@@ -15,5 +15,8 @@ The human-facing site grows here, separate from `api.textmate3.com`, which serve
 | `/blog`                   | The blog, with posts at `/blog/YYYY/MM/DD/slug`                    |
 | `/faq`                    | Frequently asked questions                                         |
 | `/support`                | Where to get help, which is GitHub issues on `textmate3/textmate`  |
+| `/download`               | The current build's zip, its minimum macOS and its release notes   |
+
+`/download` names one release by hand, the same archive the update feed at `api.textmate3.com/appcast.xml` points to, so a download and an update are the same bytes. It moves to each new release by editing its links. Nothing links to it yet, and it asks search engines not to index it.
 
 Each route is a folder with an `index.html`. The shared styles are in `assets/site.css`.
